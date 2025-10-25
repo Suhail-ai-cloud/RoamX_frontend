@@ -1,0 +1,58 @@
+.pb-container {
+  margin: 2rem 0;
+  font-family: "Inter", sans-serif;
+}
+
+.pb-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.pb-slot-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  border: 1px solid #e0e0e0;
+}
+
+.pb-slot-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #222;
+}
+
+.pb-slot-header p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.pb-slot-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.pb-room-info {
+  display: flex;
+  gap: 0.8rem;
+  font-size: 0.9rem;
+  align-items: center;
+  flex-wrap: wrap;
+  color: #333;
+}
+
+.pb-room-info span {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: #f9f9f9;
+  padding: 0.3rem 0.5rem;
+  border-radius: 6px;
+}

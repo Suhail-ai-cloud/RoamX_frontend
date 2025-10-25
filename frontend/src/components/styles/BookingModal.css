@@ -1,0 +1,108 @@
+.bm-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.bm-modal {
+  background: #fff;
+  border-radius: 12px;
+  width: 400px;
+  max-width: 95%;
+  padding: 1.5rem;
+  position: relative;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.bm-close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.bm-header h2 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.bm-dates {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.bm-form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.bm-form-group label {
+  margin-bottom: 0.4rem;
+  font-weight: 500;
+}
+
+.bm-form-group input,
+.bm-form-group select {
+  padding: 0.5rem 0.7rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.bm-room-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 1rem 0;
+  font-size: 0.95rem;
+}
+
+.bm-room-info div {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.bm-advance {
+  font-weight: 600;
+  color: #0077cc;
+}
+
+.bm-submit-btn,
+.bm-special-btn {
+  padding: 0.7rem;
+  background: #0077cc;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.2s;
+}
+
+.bm-submit-btn:hover,
+.bm-special-btn:hover {
+  background: #005fa3;
+}
+
+.bm-shortage {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  text-align: center;
+}

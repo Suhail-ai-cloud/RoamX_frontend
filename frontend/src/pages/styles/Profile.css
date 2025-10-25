@@ -1,0 +1,15 @@
+.profile-page {
+  padding: 32px;
+}
+
+.profile-info p {
+  margin-bottom: 10px;
+}
+
+.profile-form input {
+  display: block;
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}

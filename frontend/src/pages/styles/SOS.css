@@ -1,0 +1,14 @@
+.sos-page {
+  padding: 32px;
+  text-align: center;
+}
+
+.btn-sos {
+  background: #ff5c5c;
+  color: #fff;
+  border: none;
+  padding: 16px 32px;
+  font-size: 1.2rem;
+  border-radius: 16px;
+  cursor: pointer;
+}

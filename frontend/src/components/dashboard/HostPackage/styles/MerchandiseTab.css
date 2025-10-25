@@ -1,0 +1,302 @@
+/* ---------- Container ---------- */
+.mtx-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 1rem;
+  font-family: "Inter", sans-serif;
+  color: #222;
+}
+
+/* ---------- Error ---------- */
+.mtx-error {
+  color: #ff4d4f;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+/* ---------- Add Button ---------- */
+.mtx-add-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #5a67f2;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  border: none;
+  transition: all 0.3s ease;
+}
+.mtx-add-btn:hover {
+  background: #434aa8;
+  scale: 1.05;
+}
+
+/* ---------- Modal Backdrop ---------- */
+.mtx-modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 5vh;
+}
+
+/* ---------- Modal Form ---------- */
+.mtx-form-modal {
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(10px);
+  padding: 2rem;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 600px;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Close Button */
+.mtx-modal-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #ff4d4f;
+  border: none;
+  color: white;
+  padding: 0.3rem 0.6rem;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+}
+.mtx-modal-close:hover {
+  background: #d9363e;
+  scale: 1.1;
+}
+
+/* ---------- Form Rows ---------- */
+.mtx-form-row {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+.mtx-form-row input,
+.mtx-form-row textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+.mtx-form-row input:focus,
+.mtx-form-row textarea:focus {
+  border-color: #5a67f2;
+  box-shadow: 0 0 5px rgba(90,103,242,0.3);
+}
+.mtx-form-row label {
+  position: absolute;
+  left: 1rem;
+  top: -0.8rem;
+  background: white;
+  padding: 0 0.3rem;
+  font-size: 0.9rem;
+  color: #555;
+  pointer-events: none;
+}
+
+/* Custom file upload */
+.mtx-custom-upload {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #edf2ff;
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #5a67f2;
+  font-weight: 500;
+  border: 1px dashed #5a67f2;
+}
+.mtx-custom-upload:hover {
+  background: #e2e8ff;
+  scale: 1.05;
+}
+
+/* ---------- Image Preview Grid ---------- */
+.mtx-image-preview-grid {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+.mtx-image-preview {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #ddd;
+}
+.mtx-image-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.mtx-remove-img {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  background: rgba(255,0,0,0.8);
+  border: none;
+  color: white;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 0.1rem 0.3rem;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mtx-remove-img:hover {
+  background: rgba(255,0,0,1);
+  scale: 1.1;
+}
+
+/* ---------- Submit Button ---------- */
+.mtx-submit-btn {
+  background: #5a67f2;
+  color: white;
+  padding: 0.8rem 1.2rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+.mtx-submit-btn:hover {
+  background: #434aa8;
+  scale: 1.05;
+}
+
+/* ---------- Divider ---------- */
+.mtx-divider {
+  margin: 2rem 0;
+  border: none;
+  height: 1px;
+  background: #eee;
+}
+
+/* ---------- Merchandise Cards ---------- */
+.mtx-merch-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 1rem;
+}
+.mtx-merch-card {
+  background: white;
+  border-radius: 15px;
+  padding: 1rem;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+}
+.mtx-merch-card:hover {
+  scale: 1.03;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.glass-card {
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(10px);
+}
+
+/* ---------- Card Actions ---------- */
+.mtx-card-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+.mtx-card-actions button {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  border: none;
+  padding: 0.5rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.mtx-card-actions button:hover {
+  scale: 1.05;
+}
+.mtx-card-actions button:first-child { background: #5a67f2; color: white; }
+.mtx-card-actions button:last-child { background: #ff4d4f; color: white; }
+
+/* ---------- Image Grid in Card ---------- */
+.mtx-image-grid {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+.mtx-image-card {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  border: 1px solid #ddd;
+}
+.mtx-image-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------- Skeleton Loader ---------- */
+.mtx-skeleton-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 1rem;
+}
+.mtx-skeleton-card {
+  background: #eee;
+  height: 200px;
+  border-radius: 15px;
+  animation: shimmer 1.5s infinite linear;
+}
+@keyframes shimmer {
+  0% { background-position: -200px 0; }
+  100% { background-position: 200px 0; }
+}
+
+/* Apply shimmer animation to skeleton cards */
+.mtx-skeleton-card {
+  background: linear-gradient(90deg, #eee 25%, #f5f5f5 50%, #eee 75%);
+  background-size: 400px 100%;
+  height: 200px;
+  border-radius: 15px;
+  animation: shimmer 1.5s infinite linear;
+}
+
+
+/* ---------- No Data ---------- */
+.mtx-no-data {
+  text-align: center;
+  color: #888;
+  font-weight: 500;
+  margin: 2rem 0;
+}

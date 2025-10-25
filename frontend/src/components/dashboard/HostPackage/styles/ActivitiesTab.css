@@ -1,0 +1,144 @@
+.atx-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 2rem;
+  font-family: 'Inter', sans-serif;
+}
+
+.atx-error {
+  color: #dc2626;
+  margin-bottom: 1rem;
+}
+
+.atx-form {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.atx-form-row {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.atx-form-row input,
+.atx-form-row textarea,
+.atx-form-row select {
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.atx-form-row input:focus,
+.atx-form-row textarea:focus,
+.atx-form-row select:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 5px rgba(79,70,229,0.3);
+}
+
+.atx-form-row label {
+  position: absolute;
+  top: -10px;
+  left: 10px;
+  background: #fff;
+  font-size: 0.85rem;
+  color: #4f46e5;
+  padding: 0 4px;
+}
+
+.atx-form-row-group {
+  display: flex;
+  gap: 1rem;
+}
+
+.checkbox-row {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.atx-submit {
+  background: #4f46e5;
+  color: #fff;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.atx-submit:hover { background: #4338ca; }
+
+.atx-list {
+  margin-top: 2rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.atx-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 1rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.atx-card img.atx-img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.atx-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.atx-actions button {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.2s;
+}
+
+.atx-actions button:first-child { background: #4f46e5; color: #fff; }
+.atx-actions button:first-child:hover { background: #4338ca; }
+
+.atx-actions button:last-child { background: #dc2626; color: #fff; }
+.atx-actions button:last-child:hover { background: #b91c1c; }
+
+.atx-skeleton {
+  height: 150px;
+  border-radius: 10px;
+  background: #e5e7eb;
+  animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+.atx-empty {
+  text-align: center;
+  color: #6b7280;
+}

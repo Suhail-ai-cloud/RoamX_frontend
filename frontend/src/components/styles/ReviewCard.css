@@ -1,0 +1,106 @@
+.review-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  margin-bottom: 16px;
+  cursor: pointer;
+  transition: transform 0.2s;
+  position: relative;
+}
+
+.review-card:hover {
+  transform: translateY(-2px);
+}
+
+.review-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.review-avatar img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar-placeholder {
+  width: 50px;
+  height: 50px;
+  background: #007bff;
+  color: #fff;
+  font-weight: bold;
+  font-size: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.review-info {
+  flex: 1;
+  margin-left: 12px;
+}
+
+.review-rating {
+  color: #f5a623;
+  font-weight: bold;
+  margin: 4px 0;
+}
+
+.review-options {
+  position: relative;
+}
+
+.options-icon {
+  cursor: pointer;
+  color: #555;
+  transition: color 0.2s;
+}
+
+.options-icon:hover {
+  color: #007bff;
+}
+
+.options-menu {
+  position: absolute;
+  right: 0;
+  top: 28px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  z-index: 10;
+  min-width: 100px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.option:hover {
+  background: #f0f0f0;
+}
+
+.option.delete {
+  color: #e74c3c;
+}
+
+.option.delete:hover {
+  background: #fceaea;
+}
+
+.review-comment {
+  margin-top: 12px;
+  line-height: 1.5;
+  color: #333;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}

@@ -1,0 +1,115 @@
+/* Container */
+.hc-container {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1rem;
+  margin: 1rem;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 280px;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Badge */
+.hc-badge {
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.25rem 0.6rem;
+  border-radius: 10px;
+  background: #e0e0e0;
+  color: #333;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+.hc-badge.hc-premium {
+  background: #d9edf7;
+  color: #31708f;
+}
+
+/* Summary Image & Name */
+.hc-img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 0.5rem;
+}
+.hc-name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #222;
+  text-align: center;
+}
+
+/* Expanded Card */
+.hc-expanded {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 400px;
+  max-width: 90vw;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Close Button */
+.hc-close {
+  align-self: flex-end;
+  font-size: 1.6rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #555;
+  transition: color 0.2s ease;
+}
+.hc-close:hover {
+  color: #000;
+}
+
+/* Large Profile Image */
+.hc-img-large {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  align-self: center;
+  margin-bottom: 1rem;
+}
+
+/* Details */
+.hc-details h3 {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+.hc-details p {
+  font-size: 0.95rem;
+  color: #444;
+  line-height: 1.5;
+  margin: 0.25rem 0;
+}
+
+/* Call Button */
+.hc-call {
+  background: #31708f;
+  color: #fff;
+  padding: 0.4rem 0.8rem;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.hc-call:hover {
+  background: #245269;
+  transform: translateY(-1px);
+}

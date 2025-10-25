@@ -1,0 +1,252 @@
+/* Container */
+.pdsx-container {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  max-width: 800px;
+  margin: 20px auto;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Header */
+.pdsx-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.pdsx-header h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.pdsx-edit-btn {
+  background: #4f46e5;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.pdsx-edit-btn:hover {
+  background: #4338ca;
+}
+
+/* Form Styles */
+.pdsx-form-container label {
+  display: block;
+  margin-bottom: 12px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.pdsx-form-container input,
+.pdsx-form-container textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 4px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.pdsx-form-container input:focus,
+.pdsx-form-container textarea:focus {
+  border-color: #4f46e5;
+  outline: none;
+}
+
+/* Image Section */
+.pdsx-images-section {
+  margin-top: 20px;
+}
+
+.pdsx-image-preview-container {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.pdsx-image-wrapper {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f3f4f6;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pdsx-image-preview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.pdsx-image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e5e7eb;
+  color: #6b7280;
+  font-size: 0.9rem;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.pdsx-remove-img-btn {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.pdsx-add-img-btn {
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #f3f4f6;
+  border: 2px dashed #9ca3af;
+  cursor: pointer;
+  font-weight: 500;
+  color: #374151;
+  transition: all 0.3s;
+}
+
+.pdsx-add-img-btn:hover {
+  background: #e5e7eb;
+  border-color: #6b7280;
+}
+
+/* Form Actions */
+.pdsx-form-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+}
+
+.pdsx-save-btn {
+  background: #10b981;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.pdsx-save-btn:hover {
+  background: #059669;
+}
+
+.pdsx-cancel-btn {
+  background: #ef4444;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.pdsx-cancel-btn:hover {
+  background: #b91c1c;
+}
+
+/* Info Container */
+.pdsx-info-container h3 {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+.pdsx-info-container p {
+  margin-bottom: 6px;
+  color: #4b5563;
+}
+
+.pdsx-images-preview {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.pdsx-images-preview img {
+  width: 80px;
+  height: 80px;
+  border-radius: 12px;
+  object-fit: cover;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.pdsx-images-preview img:hover {
+  transform: scale(1.05);
+}
+
+/* Skeleton Loaders */
+.pdsx-skeleton {
+  background: #e5e7eb;
+  border-radius: 8px;
+  animation: pdsx-pulse 1.5s infinite ease-in-out;
+}
+
+.pdsx-skel-title {
+  width: 50%;
+  height: 24px;
+  margin-bottom: 8px;
+}
+
+.pdsx-skel-text {
+  width: 100%;
+  height: 16px;
+  margin-bottom: 6px;
+}
+
+.pdsx-skel-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 12px;
+}
+
+@keyframes pdsx-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+/* Image Modal */
+.pdsx-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.pdsx-modal-img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+}

@@ -1,0 +1,61 @@
+/* Global font and sizing */
+:root {
+  --font-family: 'Inter', 'Roboto', 'Helvetica Neue', sans-serif;
+  --font-size-base: 13px; /* base small font size */
+  --line-height-base: 1.4;
+  --color-text: #111;
+  --color-muted: #555;
+  --color-bg: #fff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+}
+
+body {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+  background-color: inherit;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 0.25em;
+}
+
+p {
+  font-size: 0.9rem; /* slightly smaller for subtle display */
+  line-height: 1.4;
+  color: var(--color-muted);
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+small {
+  font-size: 0.75rem;
+}
+
+strong {
+  font-weight: 700;
+}

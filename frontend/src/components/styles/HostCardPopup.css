@@ -1,0 +1,188 @@
+.host-popup-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.host-popup-card {
+  width: 320px;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  font-family: Arial, sans-serif;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.host-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.host-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  margin-right: 12px;
+  object-fit: cover;
+}
+
+.host-info {
+  flex: 1;
+}
+
+.host-name {
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.verified-badge {
+  color: #2ecc71;
+}
+
+.premium-badge {
+  display: inline-block;
+  background-color: #f1c40f;
+  color: #fff;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-weight: bold;
+  margin-top: 4px;
+}
+
+.host-bio {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 12px;
+  min-height: 40px;
+}
+
+.host-rating {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.chat-host-btn {
+  width: 100%;
+  padding: 10px 0;
+  background-color: #3498db;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.chat-host-btn:hover {
+  background-color: #2980b9;
+}
+
+/* Skeletons */
+.host-skeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.avatar-skeleton {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #eee;
+}
+
+.text-skeleton {
+  height: 14px;
+  background: #eee;
+  border-radius: 4px;
+}
+
+.text-skeleton.short {
+  width: 40%;
+}
+
+.text-skeleton.long {
+  width: 80%;
+}
+
+.button-skeleton {
+  height: 36px;
+  width: 100%;
+  background: #ddd;
+  border-radius: 8px;
+}
+/* Floating Host Visibility */
+.floating-host.visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: scale(1);
+}
+.floating-host.hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: scale(0.9);
+}
+
+/* Skeleton loader */
+.host-skeleton {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.avatar-skeleton {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #e0e0e0;
+  animation: pulse 1.5s infinite;
+}
+.text-skeleton {
+  height: 16px;
+  background: #e0e0e0;
+  width: 70%;
+  border-radius: 8px;
+  animation: pulse 1.5s infinite;
+}
+.text-skeleton.short { width: 40%; }
+.text-skeleton.long { width: 90%; }
+.button-skeleton {
+  width: 120px;
+  height: 36px;
+  background: #e0e0e0;
+  border-radius: 50px;
+  animation: pulse 1.5s infinite;
+}
+
+/* Verified / Premium badges */
+.verified-badge { color: #2bc48a; margin-left: 4px; }
+.premium-badge {
+  background: linear-gradient(135deg, #ff7b54, #ffbd69);
+  color: #fff;
+  font-size: 0.75rem;
+  padding: 2px 6px;
+  border-radius: 6px;
+  margin-left: 6px;
+}

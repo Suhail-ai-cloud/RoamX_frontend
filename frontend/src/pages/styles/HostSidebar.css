@@ -1,0 +1,26 @@
+.host-sidebar {
+  width: 250px;
+  background: #2c3e50;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.host-sidebar h2 {
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.host-sidebar nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 0;
+  display: block;
+}
+
+.host-sidebar nav a.active {
+  font-weight: bold;
+  color: #f39c12;
+}

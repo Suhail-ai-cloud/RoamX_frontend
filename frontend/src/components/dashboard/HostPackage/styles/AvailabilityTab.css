@@ -1,0 +1,285 @@
+/* ----------------------------
+  Container & Tabs
+---------------------------- */
+.avx-container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  font-family: "Inter", sans-serif;
+  color: #333;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.avx-tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.avx-tab,
+.avx-tab-active {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.avx-tab {
+  background: #fff;
+  color: #555;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.avx-tab:hover {
+  background: #f0f0f0;
+}
+
+.avx-tab-active {
+  background: #ff5a5f;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* ----------------------------
+  Forms & Inputs
+---------------------------- */
+.avx-form-row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.avx-form-row input,
+.avx-form-row select {
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  flex: 1;
+  min-width: 120px;
+  transition: all 0.2s ease;
+}
+
+.avx-form-row input:focus,
+.avx-form-row select:focus {
+  outline: none;
+  border-color: #ff5a5f;
+  box-shadow: 0 0 5px rgba(255,90,95,0.3);
+}
+
+.avx-form-row button {
+  padding: 0.55rem 1.2rem;
+  background: #ff5a5f;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.avx-form-row button:disabled {
+  background: #ffb1b3;
+  cursor: not-allowed;
+}
+
+.avx-form-row button:hover:not(:disabled) {
+  background: #e0484b;
+}
+
+/* ----------------------------
+  Lists & Cards
+---------------------------- */
+.avx-list {
+  list-style: none;
+  padding: 0;
+}
+
+.avx-list li {
+  padding: 0.5rem 1rem;
+  margin-bottom: 0.5rem;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* Slots Grid */
+.avx-slots-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  margin-top: 1rem;
+}
+
+.avx-slot-card,
+.avx-room-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  transition: all 0.2s ease;
+}
+
+.avx-slot-card:hover,
+.avx-room-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.avx-slot-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.avx-delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  color: #ff5a5f;
+  transition: color 0.2s ease;
+}
+
+.avx-delete-btn:hover {
+  color: #e0484b;
+}
+
+.avx-slot-rooms span {
+  display: inline-block;
+  margin-right: 0.5rem;
+  margin-bottom: 0.25rem;
+  background: #ffefef;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.875rem;
+}
+
+/* Add Buttons */
+.avx-add-btn {
+  background: #ff5a5f;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  transition: background 0.3s ease;
+}
+
+.avx-add-btn:hover {
+  background: #e0484b;
+}
+
+/* ----------------------------
+  Modals
+---------------------------- */
+.avx-modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.avx-modal-content {
+  background: #fff;
+  border-radius: 12px;
+  padding: 2rem;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.avx-modal-content h3 {
+  margin: 0 0 1rem 0;
+  color: #ff5a5f;
+}
+
+.avx-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.avx-modal-actions button {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.avx-modal-actions button:first-child {
+  background: #ff5a5f;
+  color: #fff;
+  transition: background 0.3s ease;
+}
+
+.avx-modal-actions button:first-child:hover:not(:disabled) {
+  background: #e0484b;
+}
+
+.avx-modal-actions button:last-child {
+  background: #ddd;
+}
+
+.avx-modal-actions button:last-child:hover {
+  background: #ccc;
+}
+
+/* ----------------------------
+  Skeleton Text
+---------------------------- */
+.avx-skel-text {
+  height: 1.2rem;
+  width: 100%;
+  max-width: 200px;
+  background: #eee;
+  border-radius: 6px;
+  margin: 0.5rem 0;
+  animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+  0% { background-color: #eee; }
+  50% { background-color: #ddd; }
+  100% { background-color: #eee; }
+}
+
+/* ----------------------------
+  Calendar Override
+---------------------------- */
+.react-calendar {
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.react-calendar__tile--range {
+  background: #ff5a5f !important;
+  color: #fff !important;
+  border-radius: 6px;
+}
+
+.react-calendar__tile--active {
+  background: #ff5a5f !important;
+  color: #fff !important;
+}

@@ -1,0 +1,74 @@
+.dashboard-page {
+  padding: 20px;
+}
+
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.package-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s;
+}
+
+.package-card:hover {
+  transform: translateY(-5px);
+}
+
+.package-image img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.package-info {
+  padding: 15px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.package-info h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.2rem;
+}
+
+.package-info .location {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.package-info .description {
+  font-size: 0.9rem;
+  color: #333;
+  margin-bottom: 10px;
+  flex: 1;
+}
+
+.package-info .price {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.package-info button {
+  background-color: #3b82f6;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.package-info button:hover {
+  background-color: #2563eb;
+}

@@ -1,0 +1,202 @@
+/* ========================================
+   Package Card Container
+======================================== */
+.package-card {
+  position: relative;
+  width: 270px;
+  border-radius: 16px;
+  overflow: hidden;
+  margin: 12px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #fff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+}
+
+.package-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ========================================
+   Image Container
+======================================== */
+.package-img-container {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.package-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.package-card:hover .package-img-container img {
+  transform: scale(1.08);
+}
+
+/* Badge */
+.package-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 5px 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #fff;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ff5a5f, #fc6d3f);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-transform: uppercase;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  z-index: 5;
+}
+
+/* Wishlist Icon */
+.wishlist-icon {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 50%;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  z-index: 5;
+}
+
+.wishlist-icon:hover {
+  background: rgba(0, 0, 0, 0.65);
+  transform: scale(1.15);
+}
+
+/* ========================================
+   Card Content
+======================================== */
+.package-content {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.package-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 2px;
+}
+
+.package-desc {
+  font-size: 0.85rem;
+  color: #555;
+  line-height: 1.3;
+  height: 40px;
+  overflow: hidden;
+}
+
+.package-duration {
+  font-size: 0.8rem;
+  color: #777;
+}
+
+.price-book {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.price {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1a7f37;
+}
+
+.btn {
+  padding: 6px 12px;
+  background-color: #1a7f37;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #16632a;
+  transform: scale(1.05);
+}
+
+/* ========================================
+   Skeleton / Loading Placeholder
+======================================== */
+.package-skeleton {
+  background: #f2f2f2;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow: hidden;
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+.skeleton-img {
+  width: 100%;
+  height: 180px;
+  background: #e0e0e0;
+}
+
+.skeleton-line {
+  height: 12px;
+  background: #e0e0e0;
+  border-radius: 6px;
+}
+
+.skeleton-line.short {
+  width: 60%;
+}
+
+@keyframes pulse {
+  0% { background-color: #e0e0e0; }
+  50% { background-color: #f0f0f0; }
+  100% { background-color: #e0e0e0; }
+}
+
+/* ========================================
+   Responsive Adjustments
+======================================== */
+@media (max-width: 1024px) {
+  .package-card { width: 240px; }
+  .package-img-container { height: 160px; }
+}
+
+@media (max-width: 768px) {
+  .package-card { width: 200px; }
+  .package-img-container { height: 140px; }
+}
+
+@media (max-width: 480px) {
+  .package-card { width: 160px; }
+  .package-img-container { height: 120px; }
+  .package-title { font-size: 0.95rem; }
+  .package-desc { font-size: 0.75rem; }
+  .price { font-size: 0.85rem; }
+  .btn { padding: 4px 10px; font-size: 0.75rem; }
+}
